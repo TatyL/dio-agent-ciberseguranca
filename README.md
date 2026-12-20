@@ -8,6 +8,49 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ---
 
+## Especialização: mentor de cibersegurança
+
+Evolução educacional do [DIO Agent original](https://github.com/digitalinnovationone/dio-agent), para o Bootcamp Santander Cibersegurança do Zero à Prática. A proposta é ensinar análise defensiva com uma melhoria: **formato padronizado de avaliação de risco**, incluindo contexto, evidência, impacto, probabilidade, severidade, correção e validação.
+
+A especialização utiliza arquivos Markdown, não treinamento de modelos. Foi estruturada com apoio de IA. O roteiro, a revisão estática do exemplo e os testes Python foram desenvolvidos neste ambiente; não foram realizadas sessões no Hermes nem testes em servidores reais. A validação do comportamento do agente no harness permanece como etapa de aprendizado.
+
+### Arquivos da especialização
+
+| Arquivo | Papel |
+| --- | --- |
+| [SKILL.md](skills/vulnerability-analysis/SKILL.md) | Roteiro de análise |
+| [README da skill](skills/vulnerability-analysis/README.md) | Explicação para estudantes |
+| [Conhecimento](agent/knowledge/security-basics.md) | Conceitos, matriz e controles |
+| [Persona](agent/persona.md) | Postura de mentor de segurança |
+| [AGENTS.md](AGENTS.md) | Registro da skill e da base de conhecimento |
+| [Exemplo inseguro](examples/app_vulneravel.py) | Construção de SQL para revisão estática, sem execução |
+| [Exemplo corrigido](examples/app.py) | Consulta parametrizada e autenticação didática em SQLite |
+| [Testes](tests/test_security_lab.py) | Regressão local com dados fictícios |
+| [Relatório de revisão](evidencias/revisao.md) | Evidência de análise estática e cenários para o Hermes |
+| [Saída dos testes](evidencias/testes.txt) | Resultados efetivamente executados |
+
+### Como rodar no Hermes
+
+1. Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs/getting-started/installation). No Windows, escolha a instalação nativa indicada na documentação ou WSL2, conforme preferência e requisitos. Configure um provedor de modelo de sua escolha; não compartilhe chaves de API.
+2. Na página do seu fork, use **Code → Download ZIP** e extraia os arquivos (ou clone pela URL do seu repositório).
+3. Abra o terminal do VS Code na pasta extraída, onde está este README e `AGENTS.md`. Inicie o harness com `hermes`.
+4. Solicite a leitura de `AGENTS.md` e peça para usar a skill em um cenário autorizado. Veja os prompts no relatório de revisão. Se o agente não localizar a skill, confira o diretório atual.
+
+### Testes locais sem Hermes
+
+Com Python 3 instalado, na raiz do projeto:
+
+```powershell
+py examples/app.py
+py -m unittest discover -s tests -v
+```
+
+No Linux ou macOS, use `python3` no lugar de `py`. Não há dependência externa para estes testes. O banco é criado em memória e descartado. O exemplo inseguro apenas constrói texto para análise estática; não executa uma consulta vulnerável nem simula um ataque a um serviço real.
+
+Os testes verificam o login fictício, entradas inválidas e o tratamento de caracteres especiais. Não são uma certificação de segurança, nem validam o comportamento de um modelo no Hermes. O exemplo não é um sistema de autenticação pronto para produção (faltam, por exemplo, controles de abuso, sessões e configuração operacional).
+
+---
+
 ## ✨ Três palavras para começar
 
 - 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
@@ -57,6 +100,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Avalia contexto, riscos e medidas defensivas | "Quero revisar meu código de laboratório com você." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
