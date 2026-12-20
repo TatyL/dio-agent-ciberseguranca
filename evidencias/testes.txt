@@ -1,0 +1,15 @@
+Python 3.12.16
+Conta fictícia válida: True
+Senha incorreta: False
+Usuário inexistente: False
+test_caracteres_especiais_sao_dados (test_security_lab.TestSecurityLab.test_caracteres_especiais_sao_dados) ... ok
+test_conta_valida_com_apostrofo (test_security_lab.TestSecurityLab.test_conta_valida_com_apostrofo) ... ok
+test_entrada_vazia (test_security_lab.TestSecurityLab.test_entrada_vazia) ... ok
+test_exemplo_inseguro_apenas_constroi_texto (test_security_lab.TestSecurityLab.test_exemplo_inseguro_apenas_constroi_texto) ... ok
+test_senha_errada (test_security_lab.TestSecurityLab.test_senha_errada) ... ok
+test_usuario_inexistente (test_security_lab.TestSecurityLab.test_usuario_inexistente) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.308s
+
+OK
