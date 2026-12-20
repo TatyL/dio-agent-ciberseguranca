@@ -56,4 +56,5 @@ Descreva um caso hipotético com impacto 2 e probabilidade 3, justificando os va
 
 - Revisão estática realizada neste ambiente.
 - Seis testes Python executados com sucesso (ver saída de terminal).
+- Validação guiada complementar: realizada no ChatGPT, conforme [registro de cenários e respostas](validacao-chatgpt.md). Os turnos de continuidade são fictícios e a avaliação é guiada, não independente.
 - Sessões de Hermes: pendentes. Para registrar evidências próprias, execute os prompts, anote respostas e resultados, e capture a tela somente se desejar. Não registre credenciais ou dados pessoais.
