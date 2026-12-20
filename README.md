@@ -12,7 +12,7 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 Evolução educacional do [DIO Agent original](https://github.com/digitalinnovationone/dio-agent), para o Bootcamp Santander Cibersegurança do Zero à Prática. A proposta é ensinar análise defensiva com uma melhoria: **formato padronizado de avaliação de risco**, incluindo contexto, evidência, impacto, probabilidade, severidade, correção e validação.
 
-A especialização utiliza arquivos Markdown, não treinamento de modelos. Foi estruturada com apoio de IA. O roteiro, a revisão estática do exemplo e os testes Python foram desenvolvidos neste ambiente; não foram realizadas sessões no Hermes nem testes em servidores reais. A validação do comportamento do agente no harness permanece como etapa de aprendizado.
+A especialização utiliza arquivos Markdown, não treinamento de modelos. Foi estruturada com apoio de IA. O roteiro, a revisão estática do exemplo e os testes Python foram desenvolvidos neste ambiente; não foram realizadas sessões no Hermes nem testes em servidores reais. Foi realizada uma validação complementar guiada no ChatGPT, com aplicação explícita da skill aos três cenários documentados. O carregamento automático e o comportamento no Hermes permanecem pendentes.
 
 ### Arquivos da especialização
 
@@ -28,6 +28,11 @@ A especialização utiliza arquivos Markdown, não treinamento de modelos. Foi e
 | [Testes](tests/test_security_lab.py) | Regressão local com dados fictícios |
 | [Relatório de revisão](evidencias/revisao.md) | Evidência de análise estática e cenários para o Hermes |
 | [Saída dos testes](evidencias/testes.txt) | Resultados efetivamente executados |
+| [Validação complementar no ChatGPT](evidencias/validacao-chatgpt.md) | Respostas geradas na aplicação guiada da skill e autoavaliação dos critérios |
+
+### Validação complementar da skill
+
+Os três cenários foram reproduzidos de forma guiada no ChatGPT: revisão de SQL e parametrização, análise de um servidor Ubuntu hipotético com contexto incompleto e classificação de severidade pela matriz de risco. A [evidência detalhada](evidencias/validacao-chatgpt.md) apresenta prompts, respostas, dados fictícios de continuação e limitações. Não se trata de uma execução independente do DIO Agent no Hermes, nem de prova de carregamento automático da skill.
 
 ### Como rodar no Hermes
 
